@@ -41,7 +41,8 @@ def main() -> int:
 
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(output_dir, exist_ok=True)
-    os.chmod(output_dir, 0o755)
+    # Never chmod the output directory itself: in the grader /output is
+    # a mount point owned by root and chmod on it fails with EPERM.
 
     path = os.path.join(output_dir, "entry.txt")
     with open(path, "w", encoding="utf-8", newline="") as f:

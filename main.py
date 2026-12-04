@@ -4,7 +4,7 @@
 Writes one short, warm, funny explanation of make.fun to
 ``$MAKEFUN_OUTPUT_DIR/entry.txt`` (``/output/entry.txt`` in the grader).
 
-The explanation is 261 characters, inside the competition's 280-character
+The explanation is 260 characters, inside the competition's 280-character
 limit, and covers all three points the bounty asks for:
 
 1. what make.fun is -- people bring the clever little AI helpers they built;
@@ -22,7 +22,7 @@ import sys
 ENTRY = (
     "Grandma, make.fun is like a county fair: people bring the clever "
     "little AI helpers they built, enter them in prize contests "
-    "\u2014 bounties, they call them \u2014 and judges score them out in "
+    "\u2014 they call them bounties \u2014 and judges score them out in "
     "the open. The best helper wins real money, and yes, the robots do "
     "the homework."
 )
